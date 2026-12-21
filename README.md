@@ -1,22 +1,27 @@
-# Folate-Polymers-Twin
+# Folate Polymers Twin
 
-**Quantifying Macromolecular Transport and Retention Kinetics of Folate-Targeted Polymers in Breast Cancer: A Physics-Informed Differentiable Digital Twin Approach**
+**Reconstruct how folate-targeted polymer nanoparticles move from plasma into a tumour, then use the calibrated model to ask what changes when the input changes.**
 
 [![tests](https://github.com/MBJamshidi/Folate-Polymers-Twin/actions/workflows/tests.yml/badge.svg)](https://github.com/MBJamshidi/Folate-Polymers-Twin/actions/workflows/tests.yml)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![pytorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
-`folate_twin` is the open-source implementation accompanying the article
-published in *ACS Omega*. It reconstructs continuous plasma and tumour
-concentration–time trajectories of folate-targeted polymeric (PSMAC-PTX)
-nanoparticles from sparse bioanalytical measurements, identifies the effective
-kinetic rate constants of a two-compartment uptake–retention model, and exposes
-the calibrated model as a fully differentiable digital twin.
+[**Read the ACS Omega paper**](https://doi.org/10.1021/acsomega.6c08392) · [**Zenodo archive**](https://zenodo.org/records/24520921) · [**Run the code**](#quick-start) · [**Browse the figures**](#results-and-figures)
 
-![Graphical abstract](docs/figures/graphical_abstract.png)
+![Folate-polymer transport from systemic input to plasma and tumour, measured and modelled concentration curves, and calibration with a physics-informed neural network followed by a differentiable RK4 rollout](docs/figures/readme-system.svg)
 
----
+*The mechanism diagram is schematic. Curves are the archived Configuration D [RK4 rollout](results/tables/rk4_digital_twin.csv); markers are the [digitised observations](#dataset), not simulated data.*
+
+## How the system works
+
+| Stage | What happens |
+| --- | --- |
+| **Observe** | Eight sampling times provide paired plasma and tumour concentrations for folate-targeted PSMAC–PTX nanoparticles in a murine breast cancer model. |
+| **Calibrate** | An inverse physics-informed neural network fits the two concentration curves and estimates effective uptake and clearance rates together. The model uses an absorption-driven input and compartment mass balances to constrain the fit between observations. |
+| **Simulate** | A differentiable RK4 integrator uses the recovered rates to generate new concentration trajectories. Autograd computes the modelled tumour concentration’s sensitivity to the systemic-input amplitude, `C0`. |
+
+This repository contains the `folate_twin` implementation and reference results for **Quantifying Macromolecular Transport and Retention Kinetics of Folate-Targeted Polymers in Breast Cancer: A Physics-Informed Differentiable Digital Twin Approach** (*ACS Omega*, 2026). The evidence is preclinical and based on one small dataset. The sensitivity is a model output, not a clinical dosing recommendation.
 
 ## Contents
 
@@ -82,6 +87,13 @@ r_t = (1/T_max) dC_t/dt̄ - k_in C_p + k_out C_t
 ```
 
 Residual-based attention weights are `w_j = (|r_p,j| + |r_t,j|) / (Σ_k (|r_p,k| + |r_t,k|) + ε)`.
+
+<details>
+<summary>View the original graphical abstract</summary>
+
+![Original graphical abstract](docs/figures/graphical_abstract.png)
+
+</details>
 
 ### Ablation configurations
 
@@ -346,18 +358,23 @@ This code, the data and the results are free to use, modify and redistribute
 in any research area, **provided that the article below is cited** in any
 publication, presentation, software or derived work that uses them.
 
-> M. B. Jamshidi, M. Jamshidi, O. Moztarzadeh, V. Yaghoubi Naei and B. F. Yates,
-> "A Physics-Informed Neural Network Digital Twin for Tracking Compartmental
-> Uptake–Retention Dynamics in Breast Cancer Nanomedicine," *ACS Omega*, 2026.
+> M. B. Jamshidi, M. Jamshidi, O. Moztarzadeh, V. Yaghoubi Naei, and B. F. Yates.
+> [Quantifying Macromolecular Transport and Retention Kinetics of Folate-Targeted Polymers in Breast Cancer: A Physics-Informed Differentiable Digital Twin Approach](https://doi.org/10.1021/acsomega.6c08392).
+> *ACS Omega* **11** (49), 77389–77411 (2026).
 
 ```bibtex
 @article{Jamshidi2026FolateTwin,
-  author  = {Jamshidi, Mohammad (Behdad) and Jamshidi, Morteza and Moztarzadeh, Omid and
+  author  = {Jamshidi, Mohammad Behdad and Jamshidi, Morteza and Moztarzadeh, Omid and
              Yaghoubi Naei, Vahid and Yates, Brian F.},
-  title   = {A Physics-Informed Neural Network Digital Twin for Tracking Compartmental
-             Uptake--Retention Dynamics in Breast Cancer Nanomedicine},
+  title   = {Quantifying Macromolecular Transport and Retention Kinetics of
+             Folate-Targeted Polymers in Breast Cancer: A Physics-Informed
+             Differentiable Digital Twin Approach},
   journal = {ACS Omega},
-  year    = {2026}
+  year    = {2026},
+  volume  = {11},
+  number  = {49},
+  pages   = {77389--77411},
+  doi     = {10.1021/acsomega.6c08392}
 }
 ```
 

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 840" width="1000" height="840" role="img" aria-labelledby="title desc">
+<title id="title">Folate-polymers twin: from sparse biodistribution data to a calibrated simulator</title>
+<desc id="desc">An absorption-driven input feeds plasma, which clears systemically and supplies a tumour compartment. Tumour also clears. Eight preclinical sample times and mass-balance equations constrain joint inference. A differentiable fourth-order Runge–Kutta solver rolls out plasma and tumour states and yields sensitivity to the model input amplitude. The chart shows the repository's calibrated RK4 curves and digitised sample markers.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#102739"/><stop offset="1" stop-color="#081721"/></linearGradient>
+  <linearGradient id="panel" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1B384C"/><stop offset="1" stop-color="#112638"/></linearGradient>
+  <radialGradient id="cell"><stop stop-color="#EAB08C" stop-opacity=".46"/><stop offset="1" stop-color="#F8AB83" stop-opacity=".04"/></radialGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 26V0H26" fill="none" stroke="#78B8D2" opacity=".11"/></pattern>
+  <marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4 0 8z" fill="#B0D0E1"/></marker>
+  <clipPath id="plot"><rect x="111" y="516" width="464" height="208"/></clipPath>
+</defs>
+<rect x="1" y="1" width="998" height="838" rx="28" fill="url(#bg)" stroke="#365166" stroke-width="2"/>
+<path d="M11 405V27a16 16 0 0 1 16-16h946a16 16 0 0 1 16 16v378Z" fill="url(#grid)"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="55" y="57" font-size="17" fill="#69E1D3" font-weight="700" text-anchor="start" letter-spacing="2">PRECLINICAL PHARMACOKINETICS</text>
+<text x="53" y="115" font-size="49" fill="#F3FAFF" font-weight="700" text-anchor="start" >From sparse samples</text>
+<text x="53" y="168" font-size="49" fill="#F3FAFF" font-weight="700" text-anchor="start" >to a differentiable twin</text>
+<text x="56" y="207" font-size="23" fill="#C0D3DE" font-weight="400" text-anchor="start" >Folate-targeted polymer nanoparticles in a murine breast cancer study</text>
+<path d="M56 232L944 232" fill="none" stroke="#375365" stroke-width="1" />
+<text x="56" y="267" font-size="17" fill="#69E1D3" font-weight="700" text-anchor="start" letter-spacing="2">01  ·  TRANSPORT MODEL</text>
+<rect x="56" y="290" width="204" height="92" rx="14" fill="url(#panel)" stroke="#304E61"/>
+<text x="74" y="326" font-size="21" fill="#F3FAFF" font-weight="700" text-anchor="start" >Systemic input</text>
+<text x="74" y="359" font-size="21" fill="#69E1D3" font-weight="700" text-anchor="start" >Cₐ(t)</text>
+<rect x="369" y="290" width="237" height="92" rx="14" fill="url(#panel)" stroke="#304E61"/>
+<text x="387" y="326" font-size="24" fill="#F3FAFF" font-weight="700" text-anchor="start" >Plasma</text>
+<text x="387" y="359" font-size="21" fill="#69E1D3" font-weight="700" text-anchor="start" >Cₚ(t)</text>
+<rect x="716" y="290" width="228" height="92" rx="14" fill="url(#panel)" stroke="#304E61"/>
+<text x="734" y="326" font-size="24" fill="#F3FAFF" font-weight="700" text-anchor="start" >Tumour</text>
+<text x="734" y="359" font-size="21" fill="#FFC29E" font-weight="700" text-anchor="start" >Cₜ(t)</text>
+<circle cx="224" cy="354" r="10" fill="#1C555F" stroke="#69E1D3" stroke-width="1.4"/>
+<circle cx="243" cy="366" r="4" fill="#1C555F" stroke="#69E1D3" stroke-width="1.4"/>
+<circle cx="215" cy="368" r="3" fill="#1C555F" stroke="#69E1D3" stroke-width="1.4"/>
+<circle cx="242" cy="344" r="4" fill="#1C555F" stroke="#69E1D3" stroke-width="1.4"/>
+<circle cx="570" cy="335" r="9" fill="#1C555F" stroke="#69E1D3" stroke-width="1.4"/>
+<circle cx="586" cy="323" r="5" fill="#1C555F" stroke="#69E1D3" stroke-width="1.4"/>
+<circle cx="583" cy="351" r="5" fill="#1C555F" stroke="#69E1D3" stroke-width="1.4"/>
+<circle cx="556" cy="350" r="4" fill="#1C555F" stroke="#69E1D3" stroke-width="1.4"/>
+<circle cx="899" cy="336" r="25" fill="url(#cell)" stroke="#B77A6C" stroke-width="1.1"/>
+<circle cx="910" cy="323" r="11" fill="url(#cell)" stroke="#B77A6C" stroke-width="1.1"/>
+<circle cx="910" cy="349" r="11" fill="url(#cell)" stroke="#B77A6C" stroke-width="1.1"/>
+<circle cx="885" cy="344" r="12" fill="url(#cell)" stroke="#B77A6C" stroke-width="1.1"/>
+<circle cx="898" cy="331" r="4" fill="#FFC29E" stroke="none" stroke-width="1"/>
+<circle cx="915" cy="343" r="3" fill="#FFC29E" stroke="none" stroke-width="1"/>
+<circle cx="882" cy="345" r="3" fill="#FFC29E" stroke="none" stroke-width="1"/>
+<path d="M270 336L356 336" fill="none" stroke="#B0D0E1" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="314" y="323" font-size="23" fill="#C0D3DE" font-weight="700" text-anchor="middle" >kₐ</text>
+<path d="M615 336L704 336" fill="none" stroke="#B0D0E1" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="661" y="323" font-size="23" fill="#C0D3DE" font-weight="700" text-anchor="middle" >kᵢₙ</text>
+<path d="M476 385L476 411" fill="none" stroke="#B0D0E1" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="491" y="407" font-size="20" fill="#C0D3DE" font-weight="700" text-anchor="start" >k₁₀</text>
+<path d="M825 385L825 411" fill="none" stroke="#B0D0E1" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="840" y="407" font-size="20" fill="#C0D3DE" font-weight="700" text-anchor="start" >kₒᵤₜ</text>
+<rect x="55" y="439" width="565" height="334" rx="17" fill="#0C2030" stroke="#2B485B"/>
+<rect x="643" y="439" width="302" height="334" rx="17" fill="url(#panel)" stroke="#2B485B"/>
+<text x="75" y="474" font-size="17" fill="#69E1D3" font-weight="700" text-anchor="start" letter-spacing="2">02  ·  OBSERVE</text>
+<text x="75" y="501" font-size="23" fill="#F3FAFF" font-weight="700" text-anchor="start" >Plasma &amp; tumour over 24 hours</text>
+<text x="665" y="474" font-size="17" fill="#69E1D3" font-weight="700" text-anchor="start" letter-spacing="2">03  ·  FIT + SIMULATE</text>
+<text x="665" y="518" font-size="23" fill="#F3FAFF" font-weight="700" text-anchor="start" >Fit states and rates</text>
+<text x="665" y="547" font-size="18" fill="#C0D3DE" font-weight="400" text-anchor="start" >Inverse PINN: observations</text>
+<text x="665" y="574" font-size="18" fill="#C0D3DE" font-weight="400" text-anchor="start" >and ODE mass balances</text>
+<path d="M676 588L676 615" fill="none" stroke="#B0D0E1" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="665" y="649" font-size="23" fill="#F3FAFF" font-weight="700" text-anchor="start" >Roll out with RK4</text>
+<text x="665" y="678" font-size="18" fill="#C0D3DE" font-weight="400" text-anchor="start" >Concentration trajectories</text>
+<text x="665" y="705" font-size="18" fill="#C0D3DE" font-weight="400" text-anchor="start" >and input sensitivity by</text>
+<text x="665" y="732" font-size="18" fill="#C0D3DE" font-weight="400" text-anchor="start" >automatic differentiation</text>
+<path d="M112 714.0L574 714.0" fill="none" stroke="#294859" stroke-width="1" />
+<text x="104" y="720.0" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="end" >0</text>
+<path d="M112 678.2222222222222L574 678.2222222222222" fill="none" stroke="#294859" stroke-width="1" />
+<text x="104" y="684.2222222222222" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="end" >100</text>
+<path d="M112 642.4444444444445L574 642.4444444444445" fill="none" stroke="#294859" stroke-width="1" />
+<text x="104" y="648.4444444444445" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="end" >200</text>
+<path d="M112 606.6666666666666L574 606.6666666666666" fill="none" stroke="#294859" stroke-width="1" />
+<text x="104" y="612.6666666666666" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="end" >300</text>
+<path d="M112 570.8888888888889L574 570.8888888888889" fill="none" stroke="#294859" stroke-width="1" />
+<text x="104" y="576.8888888888889" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="end" >400</text>
+<path d="M112.0 553L112.0 714" fill="none" stroke="#233F52" stroke-width="1" />
+<text x="112.0" y="740" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="middle" >0</text>
+<path d="M189.0 553L189.0 714" fill="none" stroke="#233F52" stroke-width="1" />
+<text x="189.0" y="740" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="middle" >4</text>
+<path d="M266.0 553L266.0 714" fill="none" stroke="#233F52" stroke-width="1" />
+<text x="266.0" y="740" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="middle" >8</text>
+<path d="M343.0 553L343.0 714" fill="none" stroke="#233F52" stroke-width="1" />
+<text x="343.0" y="740" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="middle" >12</text>
+<path d="M420.0 553L420.0 714" fill="none" stroke="#233F52" stroke-width="1" />
+<text x="420.0" y="740" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="middle" >16</text>
+<path d="M497.0 553L497.0 714" fill="none" stroke="#233F52" stroke-width="1" />
+<text x="497.0" y="740" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="middle" >20</text>
+<path d="M574.0 553L574.0 714" fill="none" stroke="#233F52" stroke-width="1" />
+<text x="574.0" y="740" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="middle" >24</text>
+<text x="79" y="542" font-size="16" fill="#C0D3DE" font-weight="400" text-anchor="start" >µg/mL</text>
+<text x="574" y="759" font-size="16" fill="#C0D3DE" font-weight="400" text-anchor="end" >time (h)</text>
+<path d="M178 531L204 531" fill="none" stroke="#69E1D3" stroke-width="3" />
+<text x="212" y="537" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="start" >Plasma</text>
+<path d="M303 531L331 531" fill="none" stroke="#FFC29E" stroke-width="3" stroke-dasharray="6 3"/>
+<text x="339" y="537" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="start" >Tumour</text>
+<circle cx="450" cy="531" r="4" fill="#0C2030" stroke="#C0D3DE" stroke-width="2"/>
+<text x="461" y="537" font-size="17" fill="#C0D3DE" font-weight="400" text-anchor="start" >Samples</text>
+<g clip-path="url(#plot)">
+<polyline points="112.0,618.3 115.8,597.4 119.7,585.0 123.5,578.2 127.4,575.2 131.2,574.7 135.1,575.9 138.9,578.1 142.8,581.0 146.7,584.3 150.5,587.9 154.3,591.5 158.2,595.2 162.1,598.9 165.9,602.5 169.8,606.1 173.6,609.6 177.4,613.0 181.3,616.3 185.2,619.5 189.0,622.6 192.9,625.6 196.7,628.5 200.6,631.3 204.4,634.0 208.2,636.6 212.1,639.2 215.9,641.6 219.8,644.0 223.7,646.3 227.5,648.6 231.4,650.7 235.2,652.8 239.1,654.8 242.9,656.8 246.8,658.6 250.6,660.5 254.5,662.2 258.3,663.9 262.1,665.6 266.0,667.2 269.9,668.7 273.7,670.2 277.5,671.6 281.4,673.0 285.2,674.4 289.1,675.7 293.0,677.0 296.8,678.2 300.6,679.4 304.5,680.5 308.4,681.6 312.2,682.7 316.1,683.7 319.9,684.7 323.8,685.7 327.6,686.6 331.5,687.5 335.3,688.4 339.1,689.2 343.0,690.0 346.9,690.8 350.7,691.6 354.5,692.3 358.4,693.0 362.2,693.7 366.1,694.4 369.9,695.0 373.8,695.7 377.6,696.3 381.5,696.8 385.3,697.4 389.2,698.0 393.1,698.5 396.9,699.0 400.8,699.5 404.6,700.0 408.4,700.4 412.3,700.9 416.1,701.3 420.0,701.7 423.8,702.1 427.7,702.5 431.5,702.9 435.4,703.3 439.2,703.6 443.1,704.0 446.9,704.3 450.8,704.6 454.7,704.9 458.5,705.2 462.3,705.5 466.2,705.8 470.1,706.1 473.9,706.3 477.8,706.6 481.6,706.8 485.4,707.1 489.3,707.3 493.2,707.5 497.0,707.7 500.8,707.9 504.7,708.1 508.6,708.3 512.4,708.5 516.2,708.7 520.1,708.9 524.0,709.0 527.8,709.2 531.7,709.3 535.5,709.5 539.3,709.7 543.2,709.8 547.0,709.9 550.9,710.1 554.8,710.2 558.6,710.3 562.5,710.4 566.3,710.6 570.2,710.7 574.0,710.8" fill="none" stroke="#69E1D3" stroke-width="3.2" stroke-linejoin="round"/>
+<polyline points="112.0,628.3 115.8,626.8 119.7,624.9 123.5,622.7 127.4,620.4 131.2,618.2 135.1,616.0 138.9,613.8 142.8,611.8 146.7,609.9 150.5,608.2 154.3,606.5 158.2,605.0 162.1,603.7 165.9,602.5 169.8,601.4 173.6,600.4 177.4,599.5 181.3,598.8 185.2,598.1 189.0,597.6 192.9,597.1 196.7,596.7 200.6,596.5 204.4,596.3 208.2,596.2 212.1,596.1 215.9,596.2 219.8,596.3 223.7,596.5 227.5,596.7 231.4,597.0 235.2,597.3 239.1,597.7 242.9,598.2 246.8,598.7 250.6,599.2 254.5,599.8 258.3,600.4 262.1,601.1 266.0,601.7 269.9,602.5 273.7,603.2 277.5,604.0 281.4,604.8 285.2,605.6 289.1,606.5 293.0,607.4 296.8,608.3 300.6,609.2 304.5,610.1 308.4,611.0 312.2,612.0 316.1,613.0 319.9,613.9 323.8,614.9 327.6,615.9 331.5,616.9 335.3,618.0 339.1,619.0 343.0,620.0 346.9,621.0 350.7,622.1 354.5,623.1 358.4,624.2 362.2,625.2 366.1,626.2 369.9,627.3 373.8,628.3 377.6,629.4 381.5,630.4 385.3,631.4 389.2,632.5 393.1,633.5 396.9,634.5 400.8,635.5 404.6,636.5 408.4,637.5 412.3,638.6 416.1,639.5 420.0,640.5 423.8,641.5 427.7,642.5 431.5,643.5 435.4,644.4 439.2,645.4 443.1,646.4 446.9,647.3 450.8,648.2 454.7,649.2 458.5,650.1 462.3,651.0 466.2,651.9 470.1,652.8 473.9,653.7 477.8,654.6 481.6,655.4 485.4,656.3 489.3,657.1 493.2,658.0 497.0,658.8 500.8,659.6 504.7,660.4 508.6,661.3 512.4,662.1 516.2,662.8 520.1,663.6 524.0,664.4 527.8,665.1 531.7,665.9 535.5,666.6 539.3,667.4 543.2,668.1 547.0,668.8 550.9,669.5 554.8,670.2 558.6,670.9 562.5,671.6 566.3,672.2 570.2,672.9 574.0,673.5" fill="none" stroke="#FFC29E" stroke-width="3.2" stroke-linejoin="round" stroke-dasharray="8 4"/>
+<circle cx="113.6" cy="618.32" r="4.3" fill="#0C2030" stroke="#69E1D3" stroke-width="2"/>
+<rect x="110.00" y="624.71" width="7.2" height="7.2" fill="#0C2030" stroke="#FFC29E" stroke-width="2"/>
+<circle cx="118.35" cy="586.11" r="4.3" fill="#0C2030" stroke="#69E1D3" stroke-width="2"/>
+<rect x="114.75" y="624.71" width="7.2" height="7.2" fill="#0C2030" stroke="#FFC29E" stroke-width="2"/>
+<circle cx="131.25" cy="570.66" r="4.3" fill="#0C2030" stroke="#69E1D3" stroke-width="2"/>
+<rect x="127.65" y="624.71" width="7.2" height="7.2" fill="#0C2030" stroke="#FFC29E" stroke-width="2"/>
+<circle cx="150.5" cy="593.02" r="4.3" fill="#0C2030" stroke="#69E1D3" stroke-width="2"/>
+<rect x="146.90" y="588.05" width="7.2" height="7.2" fill="#0C2030" stroke="#FFC29E" stroke-width="2"/>
+<circle cx="189.0" cy="617.59" r="4.3" fill="#0C2030" stroke="#69E1D3" stroke-width="2"/>
+<rect x="185.40" y="588.05" width="7.2" height="7.2" fill="#0C2030" stroke="#FFC29E" stroke-width="2"/>
+<circle cx="266.0" cy="654.17" r="4.3" fill="#0C2030" stroke="#69E1D3" stroke-width="2"/>
+<rect x="262.40" y="581.06" width="7.2" height="7.2" fill="#0C2030" stroke="#FFC29E" stroke-width="2"/>
+<circle cx="343.0" cy="670.95" r="4.3" fill="#0C2030" stroke="#69E1D3" stroke-width="2"/>
+<rect x="339.40" y="595.65" width="7.2" height="7.2" fill="#0C2030" stroke="#FFC29E" stroke-width="2"/>
+<circle cx="574.0" cy="684.33" r="4.3" fill="#0C2030" stroke="#69E1D3" stroke-width="2"/>
+<rect x="570.40" y="683.73" width="7.2" height="7.2" fill="#0C2030" stroke="#FFC29E" stroke-width="2"/>
+</g>
+<text x="57" y="809" font-size="18" fill="#C0D3DE" font-weight="400" text-anchor="start" >Configuration D · Curves: archived RK4 rollout · Markers: digitised observations</text>
+</g></svg>
